@@ -22,6 +22,31 @@ const CERTS = [
     issuer: "- Generation Girl",
   },
   {
+    image: "/cert-udemy-fullstack.png",
+    title: "The Complete Full-Stack Web Development Bootcamp",
+    issuer: "- Udemy",
+  },
+  {
+    image: "/cert-sololearn-webdev.png",
+    title: "Web Development",
+    issuer: "- Sololearn",
+  },
+  {
+    image: "/cert-sololearn-sql-intermediate.png",
+    title: "SQL Intermediate",
+    issuer: "- Sololearn",
+  },
+  {
+    image: "/cert-sololearn-intro-sql.jpg",
+    title: "Introduction to SQL",
+    issuer: "- Sololearn",
+  },
+  {
+    image: "/cert-codeorg-express.jpg",
+    title: "Express",
+    issuer: "- Code.org",
+  },
+  {
     image: "/cert-azure.png",
     title: "Microsoft Certified: Azure AI Fundamentals",
     issuer: "- Microsoft",
@@ -30,7 +55,7 @@ const CERTS = [
 ];
 
 const CertCard = ({ image, title, issuer, wide }) => (
-  <div className={`cert-card${wide ? " col-span-2 md:col-span-1 max-w-sm" : ""}`}>
+  <div className="cert-card">
     <img
       src={image}
       alt={title}

@@ -30,7 +30,8 @@ const EducationExperience = () => (
             <p className="text-white text-base font-semibold">BINUS University</p>
             <p className="text-white/60 text-sm mt-0.5">Major : Computer Science</p>
             <p className="text-white/60 text-sm">Year : 2023-2027</p>
-            <p className="text-white/60 text-sm">GPA: 3.89</p>
+            <p className="text-white/60 text-sm">GPA: 3.87</p>
+            <p className="text-white/60 text-sm">Related Coursework : Artificial Intelligence, Computer Vision</p>
           </div>
         </div>
       </div>
