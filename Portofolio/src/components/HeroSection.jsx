@@ -29,7 +29,7 @@ const HeroSection = () => (
             Contact Me
           </a>
           <a
-            href="https://drive.google.com/file/d/1KJ1PA-EzkzZqnLxwfkDX0C4M9ndYEUBV/view?usp=sharing"
+            href="/Full_CV.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-ghost"
