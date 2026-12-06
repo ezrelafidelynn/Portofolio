@@ -171,7 +171,7 @@ const ALL_PROJECTS = [
     category: "iot",
     title: "Automatic Curtain Slider",
     description: "A IoT prototype where when the sun comes up it will automatically slide open the curtain and closes when dark.",
-    image: null,
+    image: "/automatic-curtain-slide.jpg",
     video: null,
     link: "https://drive.google.com/file/d/1IxKnc4m9l2Dq9m3ryig5BK3SPXJ1XU7T/view?usp=sharing",
     github: null,
